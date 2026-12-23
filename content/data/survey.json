@@ -1,0 +1,268 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Rodmukhi Solar",
+  "link2": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Systems",
+    "href": "/#systems",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Calculator",
+    "href": "/#calculator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Projects",
+    "href": "/#projects",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Contact",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Book a survey",
+    "href": "/survey",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "Book a free rooftop survey",
+  "text3": "Tell us about the roof and the bill. We reply on WhatsApp with a day and time. There is nothing to pay.",
+  "text4": "1. Your roof",
+  "text5": "District",
+  "text6": "Choose a district",
+  "text7": "Area or thana",
+  "text8": "This district is outside our usual survey area. Send the request and we will tell you if a visit is possible.",
+  "text9": "Roof type",
+  "text10": "Choose a roof",
+  "text11": "Building height (optional)",
+  "text12": "Not sure",
+  "text13": "1 storey",
+  "text14": "2 to 3 storeys",
+  "text15": "4 to 6 storeys",
+  "text16": "7 storeys or more",
+  "text17": "Open roof area, sq ft (optional)",
+  "text18": "A rough guess is fine. Leave out shaded parts.",
+  "text19": "2. Your power use",
+  "text20": "We filled this in from your calculator result. Change anything you like.",
+  "text21": "Monthly bill (৳)",
+  "text22": "No grid line? Leave this empty and give the roof area.",
+  "text23": "Backup during load-shedding",
+  "text24": "Choose one",
+  "text25": "No, only save on the bill",
+  "text26": "Yes, for a few circuits",
+  "text27": "Yes, for the whole building",
+  "text28": "When would you like to start? (optional)",
+  "text29": "Not sure yet",
+  "text30": "Within a month",
+  "text31": "In 1 to 3 months",
+  "text32": "Later this year",
+  "text33": "Only comparing prices",
+  "text34": "A system you liked (optional)",
+  "text35": "None yet",
+  "text36": "Preferred visit day (optional)",
+  "text37": "From two days ahead. No visits on Friday.",
+  "text38": "Time of day (optional)",
+  "text39": "Any time",
+  "text40": "Morning",
+  "text41": "Midday",
+  "text42": "Late afternoon",
+  "text43": "3. How to reach you",
+  "text44": "Name",
+  "text45": "Mobile number",
+  "text46": "Anything else? (optional)",
+  "text47": "You may contact me about this survey.",
+  "text48": "Save my details in this browser for next time.",
+  "text49": "Continue on WhatsApp",
+  "text50": "Clear saved details",
+  "text51": "A survey does not confirm an installation date, a loan or net metering approval. Read the",
+  "link9": {
+    "text": "survey policy",
+    "href": "/policy#survey",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text52": "and",
+  "link10": {
+    "text": "privacy policy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text53": "Your request",
+  "text54": "Estimates only. The survey sets the real size and price.",
+  "text55": "Bring us your last bill. We will bring the tape measure.",
+  "link11": {
+    "text": "Book a free survey",
+    "href": "/survey",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text56": "Rooftop solar for homes, shops and small factories, sized from your own bill.",
+  "text57": "Plan",
+  "link12": {
+    "text": "Calculator",
+    "href": "/#calculator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Systems",
+    "href": "/#systems",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Projects",
+    "href": "/#projects",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Book a survey",
+    "href": "/survey",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text58": "Help",
+  "link16": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Warranty",
+    "href": "/policy#warranty",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Survey policy",
+    "href": "/policy#survey",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text59": "Contact",
+  "link21": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text60": "Estimates only",
+  "text61": "Sample prices",
+  "text62": "Rodmukhi Solar",
+  "link22": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Systems",
+    "href": "/#systems",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Calculator",
+    "href": "/#calculator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Projects",
+    "href": "/#projects",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Contact",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Book a survey",
+    "href": "/survey",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text63": "Questions about your roof?"
+}

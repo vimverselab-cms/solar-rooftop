@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#F2A93B",
+    "primaryContrast": "#12211B",
+    "background": "#F6F1E4",
+    "surface": "#FFFCF5",
+    "surfaceAlt": "#EBE3D0",
+    "text": "#12211B",
+    "muted": "#56604F",
+    "border": "#E2D9C6"
+  },
+  "fonts": {
+    "heading": "'Sora', sans-serif",
+    "body": "'Inter', sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}

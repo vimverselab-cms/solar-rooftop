@@ -1,0 +1,45 @@
+{
+  "title": "Solar system details — Rodmukhi Solar",
+  "description": "Panels, inverter, battery, roof space, warranty and a sample price band for one rooftop solar system.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/17762230/pexels-photo-17762230.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Solar system details — Rodmukhi Solar",
+    "description": "Panels, inverter, battery, roof space, warranty and a sample price band for one rooftop solar system.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Rooftop solar system",
+    "serviceType": "Rooftop solar installation",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "Rodmukhi Solar",
+      "description": "Estimate a rooftop solar system from your electricity bill or roof area in Bangladesh, compare sample packages and book a free survey on WhatsApp.",
+      "telephone": "+8801817807594",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "House 22, Road 7, Sector 4, Uttara",
+        "addressLocality": "Dhaka",
+        "postalCode": "1230",
+        "addressCountry": "BD"
+      },
+      "areaServed": "Bangladesh"
+    }
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F6F1E4\">"
+  ]
+}

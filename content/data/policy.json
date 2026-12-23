@@ -1,0 +1,244 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Rodmukhi Solar",
+  "link2": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Systems",
+    "href": "/#systems",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Calculator",
+    "href": "/#calculator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Projects",
+    "href": "/#projects",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Contact",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Book a survey",
+    "href": "/survey",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "Policies",
+  "text3": "What our numbers mean, what is covered and what happens to your details.",
+  "text4": "Privacy",
+  "text5": "Terms",
+  "text6": "Warranty",
+  "text7": "Survey and installation",
+  "text8": "Privacy",
+  "text9": "The survey form does not send your details to a server. It puts them in a WhatsApp message that you choose to send.",
+  "text10": "In your browser",
+  "text11": "Your last calculation is kept until you close the tab. Your theme choice and recent reference numbers stay in this browser. Your name, number and area are saved only if you tick the box, and \"Clear saved details\" removes them.",
+  "text12": "After you message us",
+  "text13": "We use your details to plan the survey and write a quotation. Ask us on WhatsApp to correct or delete them.",
+  "text14": "Terms",
+  "text15": "Sizes, prices, savings and payback times on this site are estimates based on the assumptions shown beside the calculator. They are not an offer or a guarantee.",
+  "text16": "Quotation",
+  "text17": "A written quotation after the survey sets the price and the parts. It is valid for the number of days printed on it.",
+  "text18": "Things we do not decide",
+  "text19": "Net metering approval and credit rules belong to your electricity distribution company.",
+  "text20": "Loans, rates and instalments belong to the bank.",
+  "text21": "Any government incentive depends on the rules in force when you apply.",
+  "text22": "Warranty",
+  "text23": "These are sample terms. Your signed agreement and the maker's certificates decide the real cover.",
+  "text24": "From the manufacturer",
+  "text25": "Panels: 12 years on the product and 25 years on output, which falls slowly every year.",
+  "text26": "Inverter: 5 years.",
+  "text27": "Lithium battery: 5 years, within the maker's limits for heat and use.",
+  "text28": "From us",
+  "text29": "Two years on frames, cabling and other installation work. We come back and fix faults caused by our work.",
+  "text30": "Not covered",
+  "text31": "Damage from storms, flooding, lightning beyond the fitted protection, or falling objects.",
+  "text32": "Changes made by someone else.",
+  "text33": "Lower output caused by dust, new shade or a grid fault.",
+  "text34": "Survey and installation",
+  "text35": "Before the visit",
+  "text36": "Keep your last three electricity bills ready and make sure we can reach the roof. An adult should be at home.",
+  "text37": "During the visit",
+  "text38": "We measure the roof, look at shade, the main board and the earthing. We do not drill or open live wiring. The visit takes about an hour.",
+  "text39": "Changing the day",
+  "text40": "Tell us on WhatsApp the day before. We may move a visit because of rain or strong wind.",
+  "text41": "Installation",
+  "text42": "Work starts after you accept the quotation in writing. We agree the dates with you then. We may pause for weather, because wet roofs are not safe.",
+  "text43": "Safety",
+  "text44": "Do not walk on the panels, spray them with a pressure washer or open the inverter. If you see smoke or damaged cable, use the shut-off switch if it is safe, stay away and call us. In an emergency call 999.",
+  "text45": "Bring us your last bill. We will bring the tape measure.",
+  "link9": {
+    "text": "Book a free survey",
+    "href": "/survey",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text46": "Rooftop solar for homes, shops and small factories, sized from your own bill.",
+  "text47": "Plan",
+  "link10": {
+    "text": "Calculator",
+    "href": "/#calculator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Systems",
+    "href": "/#systems",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Projects",
+    "href": "/#projects",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Book a survey",
+    "href": "/survey",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text48": "Help",
+  "link14": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Warranty",
+    "href": "/policy#warranty",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Survey policy",
+    "href": "/policy#survey",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text49": "Contact",
+  "link19": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text50": "Estimates only",
+  "text51": "Sample prices",
+  "text52": "Rodmukhi Solar",
+  "link20": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Systems",
+    "href": "/#systems",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Calculator",
+    "href": "/#calculator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Projects",
+    "href": "/#projects",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Contact",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Book a survey",
+    "href": "/survey",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text53": "Questions about your roof?"
+}

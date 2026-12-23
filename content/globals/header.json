@@ -1,0 +1,39 @@
+{
+  "links": [
+    {
+      "text": "Home",
+      "href": "/",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Policy",
+      "href": "/policy",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Survey",
+      "href": "/survey",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "System",
+      "href": "/system",
+      "target": null,
+      "rel": null,
+      "title": null
+    }
+  ],
+  "cta": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

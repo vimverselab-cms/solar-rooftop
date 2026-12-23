@@ -1,0 +1,16 @@
+{
+  "name": "Rodmukhi Solar",
+  "tagline": "",
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "Rodmukhi Solar",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "eager"
+  },
+  "email": "",
+  "phone": "",
+  "address": "",
+  "social": []
+}
